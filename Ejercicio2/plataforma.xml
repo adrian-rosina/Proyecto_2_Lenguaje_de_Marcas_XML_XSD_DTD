@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plataforma xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="plataforma.xsd" fecha_publicacion="2025-10-20">
+  <cursos>
+    <curso id="C01" codigo="WEB101">
+      <titulo>Desarrollo Web</titulo>
+      <nivel>Básico</nivel>
+      <modalidad>Online</modalidad>
+      <horas>120</horas>
+      <modulos>
+        <modulo clave="HTML">
+          <nombre>Introducción a HTML</nombre>
+          <horas>20</horas>
+        </modulo>
+        <modulo clave="CSS">
+          <nombre>Diseño con CSS</nombre>
+          <horas>25</horas>
+        </modulo>
+      </modulos>
+    </curso>
+
+    <curso id="C02" codigo="PYT201">
+      <titulo>Programación en Python</titulo>
+      <nivel>Intermedio</nivel>
+      <modalidad>Presencial</modalidad>
+      <horas>100</horas>
+    </curso>
+  </cursos>
+
+  <alumnos>
+    <alumno id="A01" nif="12345678A">
+      <nombre>Adrián Rosiña</nombre>
+      <email>adrian.rosina@example.com</email>
+      <telefono>600123456</telefono>
+    </alumno>
+    <alumno id="A02" nif="87654321B">
+      <nombre>Miriam Rodriguez</nombre>
+      <email>miriam.rodriguez@example.com</email>
+    </alumno>
+  </alumnos>
+
+  <matriculas>
+    <matricula id="M01" alumnoRef="A01" cursoRef="C01">
+      <fecha_alta>2025-09-15</fecha_alta>
+      <estado>activa</estado>
+    </matricula>
+    <matricula id="M02" alumnoRef="A02" cursoRef="C02">
+      <fecha_alta>2025-09-20</fecha_alta>
+      <estado>activa</estado>
+    </matricula>
+  </matriculas>
+
+  <evaluaciones>
+    <evaluacion id="E01" matriculaRef="M01">
+      <instrumento>Examen final</instrumento>
+      <convocatoria>Ordinaria</convocatoria>
+      <nota>9</nota>
+    </evaluacion>
+    <evaluacion id="E02" matriculaRef="M02">
+      <instrumento>Proyecto</instrumento>
+      <convocatoria>Extraordinaria</convocatoria>
+      <nota>8</nota>
+    </evaluacion>
+  </evaluaciones>
+
+</plataforma>

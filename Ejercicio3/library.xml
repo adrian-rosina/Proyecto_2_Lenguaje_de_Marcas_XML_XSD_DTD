@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE library SYSTEM "library.dtd">
+<library>
+    <book>
+        <title> El señor de los anillos</title>
+        <author>J.R.R. Tolkien</author>
+        <year>1954</year>
+        <publisher> Minotauro </publisher>
+        <pages>1567</pages>
+    </book>
+    <book>
+        <title>Normal People</title>
+        <author>Sally Rooney</author>
+        <year>2018</year>
+        <publisher> VOGUE </publisher>
+        <pages>425</pages>
+    </book>
+</library>
